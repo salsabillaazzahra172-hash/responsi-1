@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Data Pasien</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Dashboard Admin - Data Pasien</h1>
+
+        <div class="form-container">
+            <h2>Tambah Pasien</h2>
+            <input type="text" id="idPasien" placeholder="ID Pasien">
+            <input type="text" id="namaPasien" placeholder="Nama Pasien">
+            <input type="number" id="umurPasien" placeholder="Umur">
+            <input type="text" id="alamatPasien" placeholder="Alamat">
+            <input type="text" id="diagnosaPasien" placeholder="Diagnosa">
+            <button onclick="addPasien()">Tambah</button>
+        </div>
+
+        <h2>Data Pasien</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nama</th>
+                    <th>Umur</th>
+                    <th>Alamat</th>
+                    <th>Diagnosa</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody id="tabelPasien"></tbody>
+        </table>
+    </div>
+
+    <div id="editModal" class="modal">
+        <div class="modal-content">
+            <h2>Edit Data Pasien</h2>
+            <input type="text" id="editNama">
+            <input type="number" id="editUmur">
+            <input type="text" id="editAlamat">
+            <input type="text" id="editDiagnosa">
+            <button onclick="saveEdit()">Simpan</button>
+            <button class="close" onclick="closeModal()">Batal</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
